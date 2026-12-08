@@ -190,16 +190,4 @@ docker run -p 8000:8000 youtube-comment-analyzer
 
 ---
 
-## Author
 
-Juned Shaikh
-
-- LinkedIn: https://linkedin.com/in/junedshaikh04
-- GitHub: https://github.com/Junedshaikh703
-
-## Contributors
-
-| Name | GitHub | Role |
-|------|--------|------|
-| Atharva Mohite | [@MOHITEhere](https://github.com/MOHITEhere) | Project Lead & System Design. Defined the architecture and pipeline, planned the features |
-| Juned Shaikh | [@Junedshaikh703](https://github.com/Junedshaikh703) | Implementation and original commits |
